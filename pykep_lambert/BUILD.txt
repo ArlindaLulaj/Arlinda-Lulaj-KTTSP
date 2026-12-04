@@ -1,0 +1,10 @@
+Lambert solver-i origjinal i pykep 2.6.4 (src/lambert_problem.cpp nga github.com/esa/pykep),
+me boost të zëvendësuar me std:: (acosh/asinh, pi) - asnjë ndryshim në algoritëm.
+wrap.cpp jep funksionin C min_dv(...) = min mbi cw in {0,1} dhe të gjitha zgjidhjet, si compute_transfer.
+
+Linux / macOS:
+    g++ -O2 -shared -fPIC -std=c++17 -Iinc lambert_patched.cpp wrap.cpp -o ../libpklam.so
+Windows (MinGW):
+    g++ -O2 -shared -std=c++17 -Iinc lambert_patched.cpp wrap.cpp -o ../libpklam.so
+
+Nëse libpklam.so mungon, astro.py përdor automatikisht versionin numpy (i njëjti rezultat, ~15x më ngadalë).
