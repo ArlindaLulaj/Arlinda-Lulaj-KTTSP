@@ -1,0 +1,18 @@
+easy: ok=True  f=111.7580 d  exceptions=5  max normal dv=99.500  errors=[]
+   pykep: f=111.7580  pykep C++: max dV normal=99.4999  exceptions=5/5  max dV=599.452  |pykep-numpy|max=4.5e-13  -> VALID
+medium: ok=True  f=164.4753 d  exceptions=5  max normal dv=99.500  errors=[]
+   pykep: f=164.4753  pykep C++: max dV normal=99.4997  exceptions=5/5  max dV=599.441  |pykep-numpy|max=4.4e-11  -> VALID
+hard: ok=True  f=325.1082 d  exceptions=5  max normal dv=99.500  errors=[]
+   pykep: f=325.1082  pykep C++: max dV normal=99.5000  exceptions=5/5  max dV=599.437  |pykep-numpy|max=3.0e-10  -> VALID
+
+--- Përditësim (rirenditje segmentesh + DP, alternim) ---
+medium: f = 158.989  VALID (pykep C++, 5/5 kalime speciale)
+large:  f = 303.672  VALID (pykep C++, 5/5 kalime speciale)
+
+--- Përditësim 2 (model surrogat i fazës + SA me kalimin special të lirë, pastaj rirenditje + DP) ---
+medium: f = 156.760  VALID (pykep C++, 5/5 kalime speciale)
+large:  f = 300.363  VALID (pykep C++, 5/5 kalime speciale)
+
+--- Përditësim 3 (lëvizje blloqesh mes segmenteve + DP) ---
+medium: f = 147.493  VALID (pykep C++, 5/5 kalime speciale)
+large:  f = 295.542  VALID (pykep C++, 5/5 kalime speciale)
