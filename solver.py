@@ -19,7 +19,8 @@ Inside each sweep we go greedily: from the current tomato look at the next K unv
 import numpy as np, json, sys, time
 from astro import Problem, DAY2SEC
 
-MARGIN = 0.5        # m/s safety margin w.r.t. the official pykep evaluation
+import os
+MARGIN = float(os.environ.get("KTTSP_MARGIN", "0.5"))  # m/s safety margin w.r.t. the official pykep evaluation
 MIN_TOF = 0.01      # days (the stricter of the website / github instance headers)
 RES = 1.0                # grid resolution multiplier
 FULL = True              # search all departures up to the best arrival (not only the first window)
