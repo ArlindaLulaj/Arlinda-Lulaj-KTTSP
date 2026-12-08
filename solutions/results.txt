@@ -24,3 +24,4 @@ large:  f = 295.536  VALID (pykep C++, 5/5 kalime speciale)
 
 --- Përditësim 5 (rezerva 0.02 m/s + alternim rirenditje/DP/lëvizje blloqesh) ---
 large:  f = 290.420  VALID (pykep C++, 5/5 kalime speciale)
+large:  f = 289.492  VALID (pykep C++, 5/5 kalime speciale)
